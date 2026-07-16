@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Credit card body -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M22,20 L86,20 Q94,20 94,28 L94,72 Q94,80 86,80 L22,80 Q14,80 14,72 L14,28 Q14,20 22,20 Z" />
+
+    <!-- Magnetic stripe -->
+    <path
+        android:fillColor="#90CAF9"
+        android:pathData="M14,32 L94,32 L94,44 L14,44 Z" />
+
+    <!-- EMV chip body -->
+    <path
+        android:fillColor="#FFF176"
+        android:pathData="M24,50 Q22,50 22,52 L22,66 Q22,68 24,68 L42,68 Q44,68 44,66 L44,52 Q44,50 42,50 Z" />
+
+    <!-- Chip vertical divider -->
+    <path
+        android:fillColor="#F9A825"
+        android:pathData="M32,50 L32,68 L34,68 L34,50 Z" />
+
+    <!-- Chip horizontal divider -->
+    <path
+        android:fillColor="#F9A825"
+        android:pathData="M22,58 L44,58 L44,60 L22,60 Z" />
+
+    <!-- Card dots (number placeholders) -->
+    <path
+        android:fillColor="#BBDEFB"
+        android:pathData="M52,56 m-3,0 a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0" />
+    <path
+        android:fillColor="#BBDEFB"
+        android:pathData="M62,56 m-3,0 a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0" />
+    <path
+        android:fillColor="#BBDEFB"
+        android:pathData="M72,56 m-3,0 a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0" />
+    <path
+        android:fillColor="#BBDEFB"
+        android:pathData="M82,56 m-3,0 a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0" />
+
+    <!-- Success badge circle -->
+    <path
+        android:fillColor="#4CAF50"
+        android:pathData="M76,62 C84.8,62 92,69.2 92,78 C92,86.8 84.8,94 76,94 C67.2,94 60,86.8 60,78 C60,69.2 67.2,62 76,62 Z" />
+
+    <!-- Checkmark strokes (as filled paths for compatibility) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M67.5,78 L73,83.5 L85,70 L87,72 L73,87 L65.5,80 Z" />
+</vector>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SMS Credit Parser</string>
+    <string name="filter_all">All</string>
+    <string name="filter_included">Included</string>
+    <string name="filter_excluded">Excluded</string>
+    <string name="label_inr_debit">INR Debit</string>
+    <string name="label_inr_credit">INR Credit</string>
+    <string name="label_top_exclusions">Top exclusions</string>
+    <string name="close">Close</string>
+    <string name="raw_sms">Raw SMS</string>
+    <string name="exclude_reason">Exclude Reason</string>
+    <string name="transaction_details">Transaction Details</string>
+</resources>

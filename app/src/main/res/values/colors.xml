@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Brand -->
+    <color name="primary">#1565C0</color>
+    <color name="primary_dark">#003c8f</color>
+    <color name="primary_light">#5E92F3</color>
+    <color name="on_primary">#FFFFFF</color>
+
+    <!-- Surface & Background -->
+    <color name="background">#F3F4F8</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="surface_excluded">#F7F7F7</color>
+
+    <!-- Transaction type accents -->
+    <color name="debit_red">#E53935</color>
+    <color name="debit_red_light">#FFEBEE</color>
+    <color name="credit_green">#43A047</color>
+    <color name="credit_green_light">#E8F5E9</color>
+    <color name="refund_blue">#1E88E5</color>
+    <color name="refund_blue_light">#E3F2FD</color>
+    <color name="excluded_grey">#9E9E9E</color>
+    <color name="excluded_grey_light">#EEEEEE</color>
+
+    <!-- Bank avatar colors -->
+    <color name="bank_hdfc">#1565C0</color>
+    <color name="bank_icici">#C62828</color>
+    <color name="bank_axis">#6A1B9A</color>
+    <color name="bank_sbi">#1B5E20</color>
+    <color name="bank_yes">#E65100</color>
+    <color name="bank_federal">#00695C</color>
+    <color name="bank_bob">#BF360C</color>
+    <color name="bank_kotak">#283593</color>
+    <color name="bank_default">#37474F</color>
+
+    <!-- Text -->
+    <color name="text_primary">#1A1A2E</color>
+    <color name="text_secondary">#6B7280</color>
+    <color name="text_hint">#BDBDBD</color>
+
+    <!-- Chip colors -->
+    <color name="chip_include_bg">#E8F5E9</color>
+    <color name="chip_include_text">#2E7D32</color>
+    <color name="chip_exclude_bg">#FFEBEE</color>
+    <color name="chip_exclude_text">#C62828</color>
+
+    <!-- Confidence colors -->
+    <color name="confidence_high">#43A047</color>
+    <color name="confidence_medium">#FB8C00</color>
+    <color name="confidence_low">#E53935</color>
+</resources>

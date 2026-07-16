@@ -1,0 +1,14 @@
+<resources>
+    <style name="Theme.AndroidAssignment.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/primary_dark</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_splash_logo</item>
+        <item name="windowSplashScreenIconBackgroundColor">@color/primary_dark</item>
+        <item name="postSplashScreenTheme">@style/Theme.AndroidAssignment</item>
+    </style>
+
+    <style name="Theme.AndroidAssignment" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryDark">@color/primary_dark</item>
+        <item name="colorAccent">@color/primary_light</item>
+    </style>
+</resources>
